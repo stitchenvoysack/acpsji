@@ -1,0 +1,39 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[app]
+broker = "auto"
+timezone = "Europe/Moscow"
+output_dir = "exports"
+filename_prefix = "trades"
+
+default_account_id = ""
+
+reconstruction_mode = "full"
+
+lookback_days = 30
+
+[excel]
+extra_columns = false
+include_summary_sheet = true
+
+[tbank]
+base_currency = "RUB"
+token_env = "T.INVEST_TOKEN"
+base_url = "https://invest-public-api.tbank.ru/rest"
+request_timeout_seconds = 30
+normalize_futures_to_points = true
+
+[finam]
+base_currency = "RUB"
+token_env = "F.INVEST_TOKEN"
+base_url = "https://api.finam.ru/v1"
+request_timeout_seconds = 30
+request_interval_seconds = 0.32
+history_batch_days = 30
+history_limit = 50
+report_timeout_seconds = 120
+report_poll_seconds = 2
+
+[bcs]
+token_env = "B.INVEST_TOKEN"
+base_url = "https://be.broker.ru"
+request_timeout_seconds = 30
